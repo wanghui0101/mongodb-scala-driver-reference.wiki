@@ -254,4 +254,4 @@ collection.bulkWrite(writes, BulkWriteOptions().ordered(false)).printHeadResult(
 
 ----
 上一篇：[速成入门](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Quick-Tour-Primer)  
-下一篇：[管理速成](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Admin-Quick-Tour)
+下一篇：[管理速成](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Quick-Tour-Admin)
