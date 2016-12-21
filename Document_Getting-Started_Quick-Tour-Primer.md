@@ -43,5 +43,5 @@ MongoDB的Scala驱动基于回调驱动的MongoDB异步驱动。它的API是异�
 
 
 ---
-上一篇：[安装指导](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Installation-Guide)
+上一篇：[安装指导](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Installation-Guide)  
 下一篇：[速成教程](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Quick-Tour)
