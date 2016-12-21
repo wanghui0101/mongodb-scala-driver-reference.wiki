@@ -5,9 +5,9 @@
 
 ### 观察者[Observable]API
 Scala驱动的异步编程并不依赖第三方框架。为了达到这一点，Scala的API使用了观察者模式的自定义实现，它包括3个特质类[trait]：  
-1. Observable
-2. Observer
-3. Subscription
+1. Observable  
+2. Observer  
+3. Subscription  
 
 `Observable`是一个可能会有无数序列元素的提供者，它根据来自`Subscription`中的命令进行发布。  
 调用`Observable.subscribe(Subscriber)`的响应，`Observer`方法中可能的调用序列通过如下协议进行传递：
