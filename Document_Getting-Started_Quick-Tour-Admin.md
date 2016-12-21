@@ -1,0 +1,1 @@
+原文：http://mongodb.github.io/mongo-scala-driver/1.2/getting-started/quick-tour-admin/
