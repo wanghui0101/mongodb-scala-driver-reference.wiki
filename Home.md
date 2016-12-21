@@ -1,7 +1,7 @@
 原文：https://docs.mongodb.com/ecosystem/drivers/scala/
 
 # MongoDB的Scala驱动
-本部分内容是对能够通过Scala连接MongoDB的可用工具的概览。若想跳过此部分去查看更多关于细节的讨论，请访问[MongoDB Scala驱动教学](http://mongodb.github.io/mongo-scala-driver/1.0/getting-started/?_ga=1.189201772.675619294.1482198526)。
+本部分内容是对能够通过Scala连接MongoDB的可用工具的概览。若想跳过此部分去查看更多关于细节的讨论，请访问[MongoDB Scala驱动教学](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting_Started)。
 
 ## MongoDB Scala Driver
 [MongoDB Scala Driver](http://github.com/mongodb/mongo-scala-driver)是官方支持的Scala连接MongoDB的驱动。它是一个现代的符合语言习惯的支持异步和非阻塞IO的驱动。
