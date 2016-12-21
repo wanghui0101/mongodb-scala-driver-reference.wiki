@@ -4,7 +4,7 @@
 欢迎来到MongoDB Scala驱动文档中心。
 
 ## 开始
-[开始](http://mongodb.github.io/mongo-scala-driver/1.2/getting-started/)中的内容包括了安装步骤和快速起步和运行的简单教程。
+[开始](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started)中的内容包括了安装步骤和快速起步和运行的简单教程。
 
 > 注意：  
 实现是在MongoDB异步驱动的基础上构建了，并对它的[API](http://mongodb.github.io/mongo-java-driver/)进行了镜像。
