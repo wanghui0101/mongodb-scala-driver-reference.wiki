@@ -251,3 +251,7 @@ collection.bulkWrite(writes, BulkWriteOptions().ordered(false)).printHeadResult(
 
 > **重点：**  
 在MongoDB 2.6版之前，并不推荐使用批量写操作，因为这是第1个支持批量写的版本。这个方法在2.6版之前依然可以工作，但执行的时候出现问题，每个写操作每次只能执行一条。
+
+----
+上一篇：[速成入门](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Quick-Tour-Primer)  
+下一篇：[管理速成](https://github.com/wanghui0101/mongodb-scala-driver-reference/wiki/Document_Getting-Started_Admin-Quick-Tour)
