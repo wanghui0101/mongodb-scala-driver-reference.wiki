@@ -82,11 +82,8 @@ val observable: Observable<Completed> = collection.insertOne(doc)
 ```scala
 // Explictly subscribe:
 observable.insertOne(doc).subscribe(new Observer[Completed] {
-
   override def onNext(result: Completed): Unit = println("Inserted")
-
   override def onError(e: Throwable): Unit = println("Failed")
-
   override def onComplete(): Unit = println("Completed")
 })
 ```
